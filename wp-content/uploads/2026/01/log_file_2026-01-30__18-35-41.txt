@@ -1,0 +1,59 @@
+
+---Downloaded files---
+The import files for: Demo Import 1 were successfully downloaded!
+Initial max execution time = 30
+Files info:
+Site URL = http://localhost:8888/lifegarda
+Data file = /Applications/MAMP/htdocs/lifegarda/wp-content/themes/luviana/assets/demo-data/luviana.xml
+Widget file = /Applications/MAMP/htdocs/lifegarda/wp-content/themes/luviana/assets/demo-data/luviana-widgets.wie
+Customizer file = not defined!
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Footer bottom 1 : 
+
+Testo - No Title - Imported
+
+Footer bottom 2 : 
+
+Menu di navigazione - For Customers - Imported
+
+Footer bottom 3 : 
+
+Articoli recenti - Recent News - Imported
+
+Footer bottom 4 : 
+
+Testo - Contact Us - Imported
+
+Front page : 
+
+Ricerca disponibilità - No Title - Imported
+
+Page sidebar : 
+
+Ricerca disponibilità - No Title - Imported
+Tipi di alloggi - Special Offers - Imported
+Testo - Terms &amp; Conditions - Imported
+
+
+
+---ocdi/after_import---
+

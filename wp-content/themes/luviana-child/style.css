@@ -1,0 +1,595 @@
+@charset "UTF-8";
+/*!
+Theme Name: Luviana Child
+Theme URI: https://motopress.com/products/luviana
+Author: MotoPress
+Author URI: https://motopress.com
+Description: Luviana is a Gutenberg theme perfectly fitting for hotels, rental accommodations and services, boarding houses or hostels. The theme comprises an integrated online booking plugin that allows conducting reservations of your rental properties and receiving online payments.
+Version: 1.0.2
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: luviana
+Template: luviana
+*/
+
+
+/** HOMEPAGE: */
+:root {
+	--main-color: #9AD4D6;/*#c9b323;*/
+	--secondary-color: #03739a;/* #204e5f VERDE PETROLIO SCURO; */
+	--oro: #c1b086;
+}
+
+
+/* HEADER */
+header {
+	width: 100%;
+	height: 80px;
+	background-color: transparent;
+	position: absolute;
+	top: 0;
+	transition: .1s ease-in-out;
+	overflow: hidden;
+}
+#site-name {
+	line-height: 0;
+}
+#site-name img {
+	width: 70px;
+  	object-fit: contain;
+}
+header #site-navigation {
+	height: 100%;
+}
+header #site-navigation  .boxes {
+	height: 100%;
+}
+#site-navigation .logo-hamb--box {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-left: clamp(0.9375rem, -0.625rem + 7.8125vw, 3.125rem);
+	padding-right: clamp(0.9375rem, -0.625rem + 7.8125vw, 3.125rem);
+	padding-top: 20px;
+	width: 100%;
+	height: 60px;
+	position: absolute;
+	z-index: 2;
+}
+#site-name {
+	font-size: clamp(1rem, 0.7321rem + 1.3393vw, 1.5625rem);
+	color: #fff;
+}
+.hamburger-box {
+	height: 14px !important;
+}
+.hamburger.hamburger--collapse {
+	border-radius: 50%;
+	border: 3px solid;
+	width: 40px;
+	height: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding-right: 0;
+	padding-left: 0;
+	position: relative;
+	z-index: 100;
+	transition: border-color 1s ease-in-out;
+}
+.hamburger.hamburger--collapse.white {
+	border-color: #fff;
+}
+.hamburger.hamburger--collapse.black {
+	border-color: #000;
+}
+.hamburger-inner, .hamburger-inner::before {
+	width: 25px !important;
+	height: 3px !important;
+	border-radius: 2px !important;
+	transition: background-color 1.2s ease-in-out;
+}
+.hamburger.hamburger--collapse.white .hamburger-inner, 
+.hamburger.hamburger--collapse.white .hamburger-inner::before {
+	background-color: #fff !important;
+}
+.hamburger.hamburger--collapse.black .hamburger-inner, 
+.hamburger.hamburger--collapse.black .hamburger-inner::before {
+	background-color: #000 !important;
+}
+.hamburger.hamburger--collapse.is-active {
+	border-color: var(--main-color);
+	transition: border-color 1s ease-in-out;
+}
+.hamburger.hamburger--collapse.is-active .hamburger-inner,
+.hamburger.hamburger--collapse.is-active .hamburger-inner::before {
+	background-color: var(--main-color) !important;
+	transition: background-color 1s ease-in-out;
+}
+.hamburger--collapse .hamburger-inner {
+	left: 50%;
+	transform: translateX(-50%);
+}
+.hamburger--collapse.is-active .hamburger-inner {
+	transform: translateX(-50%) rotate(45deg) !important;
+}
+.hamburger--collapse.is-active .hamburger-box {
+	height: 4px !important;
+	transition: .85s;
+}
+.hamburger.hamburger--collapse .hamburger-inner::after {
+	display: none;
+}
+
+.hamburger.hamburger--collapse:hover,
+.hamburger.hamburger--collapse:focus,
+.hamburger.hamburger--collapse:active {
+	background: unset !important;
+}
+
+
+/* menu */
+.boxes {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+.box-left {
+	width: 100%;
+	/* height: 10%; */
+	background: #fff;
+	transform: translateX(-100%);
+	transition: 1s ease-in-out;
+	display: flex;
+	padding: 50px 0;
+}
+.box-left .logo-box {
+	position: absolute;
+	top: 110px;
+  	left: clamp(5rem, 2.3214rem + 13.3929vw, 10.625rem);
+	filter: grayscale();
+	opacity: .05;
+}
+.box-left .logo-box img {
+	width: 250px;
+}
+.box-left ul {
+	padding-left: 15%;
+	padding-top: 15%;
+	position: relative;
+	z-index: 1;
+}
+.box-left ul li {
+	list-style: none;
+}
+.box-left ul li a {
+	/*font-size: clamp(1rem, 0.5238rem + 2.381vw, 2rem);*/
+	font-size: clamp(1.75rem, 1.0357rem + 3.5714vw, 3.25rem);
+	position: relative;
+}
+.box-left ul li.active a {
+	color: var(--secondary-color);
+}
+.box-left ul li.active a::before {
+	background-image: url('../../uploads/2026/03/logoVERDEmenu.png');
+	background-size: 20px 25px;
+	display: inline-block;
+	width: 25px;
+	height: 25px;
+	content: "";
+	background-repeat: no-repeat;
+	position: absolute;
+	left: -27.5px;
+	top: 50%;
+	transform: translateY(-50%);
+}
+.box-right {
+	width: 100%;
+	height: 30%;
+	background: var(--main-color);
+	background-image: url('../../uploads/2026/02/logoBIANCO2-scaled.png') !important;
+    background-size: 39.5px !important;
+	transform: translateX(100%);
+	transition: 1s ease-in-out;
+	display: flex;
+	justify-content: center;
+	padding: 100px 20px;
+  	padding-top: 15%;
+}
+.box-right img {
+	height: 85vw;
+	object-fit: cover;
+	border: 8px solid #fff;
+}
+
+/* slider */
+.luviana-front-page-header .img-overb {
+	position: absolute;
+	inset: 0;
+	background: rgba(0,0,0,.3);
+	width: 100%;
+	height: 100%;
+	z-index: 1;
+}
+#child-pages-nav-slider {
+	z-index: 2;
+}
+
+/* search-bar */
+.front-page-widget-area {
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+	border-radius: 10px;
+}
+.front-page-widget-area::before {
+	border-radius: 10px;
+}
+.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-submit-button-wrapper .button {
+	border-bottom-right-radius: 10px !important;
+	border-bottom-left-radius: 10px !important;
+	padding-top: 15px;
+	padding-bottom: 15px;
+}
+.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-submit-button-wrapper {
+	margin-top: 0 !important;
+}
+#mphb_search_availability_widget-1 .mphb-search-widget-default-fields > p.mphb_widget_search-check-in-date, 
+#mphb_search_availability_widget-1 .mphb-search-widget-default-fields > p.mphb_widget_search-check-out-date {
+	margin-bottom: 5px !important;
+}
+#mphb_search_availability_widget-1 .mphb-search-widget-default-fields > p.mphb_widget_search-adults {
+	margin-bottom: 10px !important;
+}
+.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form {
+	padding-left: .875rem !important;
+	padding-right: .875rem !important;
+	padding-top: 10px !important;
+	padding-bottom: 10px !important;
+}
+.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-submit-button-wrapper {
+	padding-left: 1.6rem;
+	padding-right: 1.6rem;
+}
+.mphb_widget_search-form input[type="text"],
+.mphb_widget_search-form select {
+	background-color: #e5e8eb !important;
+}
+.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-adults select,
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-children select {
+	background-position: right .9em top 1.2em;
+}
+.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form input,
+.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form select {
+    border-radius: 5px;
+}
+
+/*
+.front-page-widget-area,
+.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-submit-button-wrapper .button:hover {
+	background: #204e5f !important;
+}*/
+
+
+
+/* MAIN CONTENT */
+/*.is-layout-epsilon .wp-block-getwid-images-stack__media-wrapper:nth-child(1) img,
+.is-layout-epsilon .wp-block-getwid-images-stack__media-wrapper:nth-child(2) img {
+	border-radius: 5px !important;
+}*/
+.is-layout-epsilon .wp-block-getwid-images-stack__media-wrapper:nth-child(2) {
+	bottom: -10px;
+}
+
+
+/* SEZIONE MAPPA */
+.box-mappa {
+	border: 1px solid var(--neroSG);
+	border-radius: 15px;
+}
+.box-mappa #map {
+	border-radius: 15px;
+}
+.box-mappa .marker {
+	display: block;
+	border: none;
+	border-radius: 50%;
+	cursor: pointer;
+	padding: 0;
+	background-size: 100%;
+	background-repeat: no-repeat;
+	width: clamp(3.75rem, 3.125rem + 3.125vw, 5.0625rem);
+	height: clamp(3.75rem, 2.5595rem + 5.9524vw, 6.25rem);
+}
+.box-mappa .marker .popUp span {
+	position: absolute;
+	top: -99px;
+	left: -150%;
+	width: 200px;
+	background: #fff;
+	padding: 10px;
+	border-radius: 8px;
+	border: 1px solid #ddd;
+}
+.box-mappa .marker .popUp span strong {
+	font-size: 20px;
+}
+.box-mappa .marker .popUp span::after {
+	content: '';
+	display: block;
+	width: 0;
+	height: 0;
+	position: absolute;
+	bottom: -24px;
+	left: 50%;
+	transform: translateX(-50%);
+	border-top:
+		10px solid #fff;
+	border-left:
+		10px solid transparent;
+	border-right:
+		10px solid transparent;
+	border-bottom:
+		15px solid transparent;
+}
+
+
+
+/* SCHEDE DATI ALLOGGIO: */
+.mphb_sc_rooms-wrapper .type-mphb_room_type {
+	padding: 0 !important;
+}
+.mphb_sc_rooms-wrapper .type-mphb_room_type .room-images-wrapper {
+	width: 25% !important;
+	padding-right: 0 !important;
+}
+.mphb_sc_rooms-wrapper .type-mphb_room_type .room-images-wrapper .post-thumbnail img {
+	border-radius: 5px !important;
+}
+.mphb_sc_rooms-wrapper .type-mphb_room_type .room-description-inner-wrapper .room-booking-details {
+	margin-left: 1.375rem !important;
+}
+.mphb_sc_rooms-wrapper .type-mphb_room_type .room-description-inner-wrapper .room-booking-details {
+	width: 45% !important;
+}
+
+.home .mphb_sc_rooms-wrapper .type-mphb_room_type .room-description-inner-wrapper .room-booking-details {
+	width: 105% !important;
+}
+
+/* SCHEDA DATI ALLOGGIO (single.php): */
+[class*="single"] .entry-header.lfg-header {
+	border-left: 15px solid var(--oro);
+}
+[class*="single"] .entry-header.lfg-header h1 {
+	font-size: clamp(1.875rem, 0.9821rem + 4.4643vw, 3.75rem) !important;
+	line-height: clamp(1.875rem, 0.9821rem + 4.4643vw, 3.75rem) !important;
+	padding-left: 15px;
+}
+[class*="mphb_room_type"] .entry-title {
+	color: var(--oro);
+}
+[class*="mphb_room_type"] .entry-header {
+	margin-top: 4rem !important;
+	margin-bottom: 0 !important;
+}
+
+
+
+/* .site-footer {
+	border-top-width: 0;
+} */
+.post-navigation-wrapper {
+	border-bottom-width: 0;
+	border-top-width: 0;
+}
+
+/* WIDGETS */
+.widget-area:first-child p:last-child {
+	width: 70%;
+}
+#menu-socials {
+	display: flex;
+	gap: 1rem;
+}
+#block-8 {
+    margin-top: 20px;
+}
+
+
+/* PAGE (page.php): */
+[class*="page"] .entry-summary {
+	font-size: clamp(1rem, 0.619rem + 1.9048vw, 1.8rem);
+}
+
+
+
+
+/* REGOLE GENERALI: */
+.wp-singular.page h1 {
+	margin-top: 100px;
+	font-size: clamp(1.5rem, 0.875rem + 3.125vw, 2.4375rem);
+}
+.wp-singular.page .entry-content > p {
+	display: none !important;
+}
+[class*="page"] img,
+[class*="single"] img,
+[class*="page"] .wp-block-getwid-images-stack .wp-block-getwid-images-stack__media {
+	border-radius: 10px !important;
+}
+[class*="page"] .box-right img {
+	border-radius: 18px !important;
+}
+[class*="page"] [id*="slick-slide"] img {
+	border-radius: unset !important;
+}
+
+/* SCHEDA DATI ALLOGGIO (single.php) - per dare priorità a questa regola specifica */
+[class*="single"] .post-thumbnail img {
+	border-radius: 20px !important;
+	margin-top: 5%;
+}
+.datepick-month-row {
+	width: 100%;
+	border-top: 2px solid #ededed;
+	border-bottom: 2px solid #ededed;
+}
+.datepick-month-row .datepick-month {
+	border: none !important;
+}
+/* CALENDARIO DISPONIBILITA' */
+.mphb-calendar.mphb-datepick .datepick-month td .mphb-date-check-out.mphb-mark-as-unavailable, .mphb-calendar.mphb-datepick .datepick-month td .mphb-date-check-out.mphb-mark-as-unavailable--check-in, .mphb-calendar.mphb-datepick .datepick-month td .mphb-date-check-in.mphb-mark-as-unavailable--check-out, .mphb-calendar.mphb-datepick .datepick-month td .mphb-out-of-season-date--check-out.mphb-mark-as-unavailable--check-in, .mphb-calendar.mphb-datepick .datepick-month td .mphb-out-of-season-date--check-in.mphb-mark-as-unavailable--check-out, .mphb-calendar.mphb-datepick .datepick-month td .mphb-out-of-season-date, .mphb-calendar.mphb-datepick .datepick-month td .mphb-mark-as-unavailable {
+	background: #ffd0d0 !important;
+	color: #a99b9b !important;
+}
+.mphb-calendar.mphb-datepick .datepick-month td .mphb-available-date {
+	background: #cef093 !important;
+}
+.mphb-calendar.mphb-datepick .datepick-month td .mphb-mark-as-unavailable--check-in, .mphb-calendar.mphb-datepick .datepick-month td .mphb-out-of-season-date--check-in {
+	background: linear-gradient(135deg, #cef093 50%, transparent 50%), #ffd0d0 !important;
+}
+.mphb-calendar.mphb-datepick .datepick-month td .mphb-mark-as-unavailable--check-out, .mphb-calendar.mphb-datepick .datepick-month td .mphb-out-of-season-date--check-out {
+	background: linear-gradient(-45deg, #cef093 50%, transparent 50%), #ffd0d0 !important;
+}
+
+
+
+
+
+body.page-has-post-thumbnail .entry-header-background::after {
+	background: var(--main-color) !important;
+	/* opacity: .3 !important; */
+}
+
+
+/** MEDIA QUERY: */
+@media(min-width: 800px) {
+	/* menu */
+	.boxes {
+		flex-direction: row;
+	}
+	.box-left {
+		width: 50%;
+		height: 100%;
+		background: #fff;
+		padding: unset;
+	}
+	.box-left .logo-box {
+		top: 200px;
+	}
+	.box-left .logo-box img {
+		width: 450px;
+	}
+	.box-right {
+		width: 50%;
+		height: 100%;
+		background: var(--main-color);
+	}
+
+	.hamburger.hamburger--collapse.is-active {
+		border-color: #fff;
+	}
+	.hamburger.hamburger--collapse.is-active .hamburger-inner,
+	.hamburger.hamburger--collapse.is-active .hamburger-inner::before {
+		background-color: #fff !important;
+	}
+
+
+}
+
+@media(min-width: 992px) {
+	.front-page-widget-area {
+		position: sticky;
+		top: 0;
+		z-index: 1000;
+		border-radius: 20px;
+	}
+	.front-page-widget-area::before {
+		border-radius: 20px;
+	}
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-submit-button-wrapper .button {
+		border-bottom-right-radius: 20px !important;
+		border-top-right-radius: 20px !important;
+		border-bottom-left-radius: unset !important;
+	}
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-submit-button-wrapper {
+		padding-left: 0;
+		padding-right: 0;
+	}
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form {
+		padding-left: 1.375rem !important;
+		padding-right: clamp(11rem, -3.3077rem + 23.0769vw, 14rem) !important;
+	}
+	.mphb_sc_rooms-wrapper .type-mphb_room_type .room-description-wrapper {
+		width: 80% !important;
+	}
+	
+	.box-left ul li.active a::before {
+	    background-size: 30px 37px;
+	    width: 55px;
+	    height: 37px;
+	    left: -37.5px;
+	    top: 53%;
+	    transform: translateY(-50%);
+    }
+	
+	.box-right img {
+		height: 25vw;
+        width: 60%;
+	}
+	
+}
+
+
+
+/*
+* Le media query max-width in ordine decrescente 
+* alla fine del foglio di stile 
+* (es. 1200px, 992px, 768px, 480px)
+*/
+@media(max-width: 991px) {
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form {
+	    padding-top: 0px !important;
+	    padding-bottom: 0px !important;
+    }
+	
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields {
+	    line-height: 1;
+	}
+	
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-check-in-date {
+	    height: 40px;
+	}
+	
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-check-in-date label,
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-check-out-date label {
+	    display: none;
+	}
+	
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-check-in-date input,
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-check-out-date input {
+	    padding: .3rem;
+		background-position: right .9em top .8em;
+	}
+	
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-adults label,
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-children label {
+	    margin-bottom: 3px;
+	}
+	
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-adults select,
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb-search-widget-default-fields .mphb_widget_search-children select {
+	    background-position: right .9em top .8em;
+		padding: .3rem;
+		height: auto;
+	}
+	
+	.front-page-widget-area .widget_mphb_search_availability_widget .mphb_widget_search-form .mphb_widget_search-submit-button-wrapper input {
+	    padding: 8px 0;
+	}
+	
+	
+}
+
+
